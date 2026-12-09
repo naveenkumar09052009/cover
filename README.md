@@ -1,6 +1,6 @@
-# Ex.06 Book Front Cover Page Design
+# Ex.03 Book Front Cover Page Design
 ## Date:02-12-2026
-##Ref No:26019228
+## Ref No:26019228
 
 ## AIM:
 To design a book front cover page using HTML and CSS.
